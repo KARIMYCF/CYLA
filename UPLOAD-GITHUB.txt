@@ -1,0 +1,55 @@
+====================================================
+ CYLA & KARIM — PUT THIS ON GITHUB (2 minutes)
+====================================================
+
+YOU ALREADY HAVE: a ready git repo (committed, branch "main").
+Pick ONE of the two methods below.
+
+----------------------------------------------------
+METHOD 1 — UPLOAD THE ZIP FROM THE BROWSER (no git)
+----------------------------------------------------
+1. Go to  https://github.com/new
+   - Repository name:  cyla-birthday
+   - Visibility:       Public   (required for free GitHub Pages)
+   - Do NOT add a README / .gitignore / license
+   - Click "Create repository"
+
+2. On the new repo page click:
+   "uploading an existing file"
+
+3. Unzip cyla-birthday-repo.zip and drag EVERYTHING that is
+   inside it (index.html, README.md, assets/ ...) into the
+   upload box. index.html must sit at the repo ROOT.
+   Click "Commit changes".
+
+4. Go to  Settings -> Pages
+   - Source:        "Deploy from a branch"
+   - Branch:        main  /  folder: / (root)
+   - Save
+
+5. Wait ~1 minute. Your public link will be:
+   https://<your-username>.github.io/cyla-birthday/
+
+   That is the link to send to Cyla.
+
+----------------------------------------------------
+METHOD 2 — TERMINAL (git push)
+----------------------------------------------------
+1. Create an EMPTY repo at https://github.com/new
+   (name: cyla-birthday, Public, no README).
+
+2. In this folder run:
+
+   git remote add origin https://github.com/<your-username>/cyla-birthday.git
+   git push -u origin main
+
+3. Then: Settings -> Pages -> Deploy from a branch ->
+   main / (root) -> Save.
+
+----------------------------------------------------
+EDITING THE SITE LATER
+----------------------------------------------------
+All texts + sticker lists:  assets/js/content.js
+New stickers:               drop files in assets/stickers/
+                            and add them in content.js
+Then commit & push (or re-upload) and the live site updates.
